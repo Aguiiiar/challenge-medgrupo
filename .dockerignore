@@ -1,0 +1,7 @@
+**/bin
+**/obj
+.git
+.env
+.agents
+.aws
+.codex
