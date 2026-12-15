@@ -10,7 +10,6 @@ public sealed class Contato
     public string Sexo { get; private set; }
     public bool Ativo { get; private set; } = true;
 
-    // Usado pelo EF Core ao materializar um cadastro existente.
     private Contato()
     {
         Nome = null!;
